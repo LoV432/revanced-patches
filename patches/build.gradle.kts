@@ -16,7 +16,7 @@ patches {
     about {
         name = "LoV432 Morphe Patches"
         description = "Patches for Morphe"
-        source = "git@github.com:lov432/morphe-patches.git"
+        source = "git@github.com:lov432/revanced-patches.git"
         author = "LoV432"
         contact = "na"
         website = "na"

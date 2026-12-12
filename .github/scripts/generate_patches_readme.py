@@ -310,7 +310,7 @@ def index_row(index, app_name, package_name, count, labels):
 def build_readme_section():
     """Build the compact app index table for the README."""
     lines = [
-        f"> **[v{ver}](https://github.com/{owner}/{repo}/releases/tag/v{ver})**"
+        f"> **[v{ver}](https://github.com/{owner}/{repo}/releases/tag/morphe-v{ver})**"
         f"&nbsp;&nbsp;&middot;&nbsp;&nbsp;`{branch}`&nbsp;&nbsp;&middot;&nbsp;&nbsp;"
         f"{totals_label()}"
         f"&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)",

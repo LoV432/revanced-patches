@@ -9,11 +9,14 @@ Patches for apps I like.
 
 ### How to use these patches
 
-Click the button below, or manually add this repo url to Morphe Manager: https://github.com/LoV432/morphe-patches
+In Morphe Manager, add a patch source with this url:
 
-<a href="https://morphe.software/add-source?github=LoV432/morphe-patches">
-  <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
-</a>
+```
+https://raw.githubusercontent.com/LoV432/revanced-patches/morphe/patches-bundle.json
+```
+
+These patches live on the `morphe` branch of this repo, so the one-click "Add to Morphe" link
+(which only works for `main` and `dev` branches) cannot be used.
 
 ## 🩹 Patches list
 
