@@ -1,3 +1,9 @@
+## [1.0.0-morphe.2](https://github.com/LoV432/revanced-patches/compare/morphe-v1.0.0-morphe.1...morphe-v1.0.0-morphe.2) (2027-01-01)
+
+### 🐛 Bug Fixes
+
+* Target NZB360LicenseHelper.isUnlocked(Service, boolean) ([5492630](https://github.com/LoV432/revanced-patches/commit/549263066c654da3b2d5120249daf3695d10dc44))
+
 ## 1.0.0-morphe.1 (2026-12-12)
 
 ### ✨ New Features

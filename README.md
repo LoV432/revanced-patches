@@ -21,7 +21,7 @@ These patches live on the `morphe` branch of this repo, so the one-click "Add to
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.0-morphe.1](https://github.com/LoV432/revanced-patches/releases/tag/morphe-v1.0.0-morphe.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`morphe`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0-morphe.2](https://github.com/LoV432/revanced-patches/releases/tag/morphe-v1.0.0-morphe.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`morphe`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
