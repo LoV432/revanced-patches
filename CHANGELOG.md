@@ -1,3 +1,9 @@
+## [1.0.0-morphe.3](https://github.com/LoV432/revanced-patches/compare/morphe-v1.0.0-morphe.2...morphe-v1.0.0-morphe.3) (2027-01-01)
+
+### ✨ New Features
+
+* Also force isAASubscriptionActive() to true ([09f0d0f](https://github.com/LoV432/revanced-patches/commit/09f0d0ffc7f9622bdcceab5fdc32cd3acc3c1a27))
+
 ## [1.0.0-morphe.2](https://github.com/LoV432/revanced-patches/compare/morphe-v1.0.0-morphe.1...morphe-v1.0.0-morphe.2) (2027-01-01)
 
 ### 🐛 Bug Fixes
