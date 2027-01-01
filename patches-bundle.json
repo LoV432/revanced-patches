@@ -1,7 +1,7 @@
 {
-  "created_at": "2027-01-01T17:51:23",
-  "description": "## [1.0.0-morphe.2](https://github.com/LoV432/revanced-patches/compare/morphe-v1.0.0-morphe.1...morphe-v1.0.0-morphe.2) (2027-01-01)\n\n### 🐛 Bug Fixes\n\n* Target NZB360LicenseHelper.isUnlocked(Service, boolean) ([5492630](https://github.com/LoV432/revanced-patches/commit/549263066c654da3b2d5120249daf3695d10dc44))",
-  "download_url": "https://github.com/LoV432/revanced-patches/releases/download/morphe-v1.0.0-morphe.2/patches-1.0.0-morphe.2.mpp",
+  "created_at": "2027-01-01T17:58:50",
+  "description": "## [1.0.0-morphe.3](https://github.com/LoV432/revanced-patches/compare/morphe-v1.0.0-morphe.2...morphe-v1.0.0-morphe.3) (2027-01-01)\n\n### ✨ New Features\n\n* Also force isAASubscriptionActive() to true ([09f0d0f](https://github.com/LoV432/revanced-patches/commit/09f0d0ffc7f9622bdcceab5fdc32cd3acc3c1a27))",
+  "download_url": "https://github.com/LoV432/revanced-patches/releases/download/morphe-v1.0.0-morphe.3/patches-1.0.0-morphe.3.mpp",
   "signature_download_url": "",
-  "version": "1.0.0-morphe.2"
+  "version": "1.0.0-morphe.3"
 }
