@@ -21,3 +21,15 @@ object IsUnlockedFingerprint : Fingerprint(
         "Z",
     ),
 )
+
+/**
+ * NZB360LicenseHelper.isAASubscriptionActive(): the all-access subscription flag.
+ * isUnlocked() checks this first, and other code reads it directly, so force it true too.
+ */
+object IsAASubscriptionActiveFingerprint : Fingerprint(
+    definingClass = "Lcom/kevinforeman/nzb360/helpers/NZB360LicenseHelper;",
+    name = "isAASubscriptionActive",
+    accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.FINAL),
+    returnType = "Z",
+    parameters = emptyList(),
+)

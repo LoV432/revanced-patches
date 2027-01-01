@@ -12,12 +12,12 @@ val unlockProPatch = patch(
     compatibleWith(COMPATIBILITY_NZB360)
 
     execute {
-        IsUnlockedFingerprint.method.addInstructions(
-            0,
-            """
-                const/4 v0, 0x1
-                return v0
-            """
-        )
+        val returnTrue = """
+            const/4 v0, 0x1
+            return v0
+        """
+
+        IsUnlockedFingerprint.method.addInstructions(0, returnTrue)
+        IsAASubscriptionActiveFingerprint.method.addInstructions(0, returnTrue)
     }
 }
